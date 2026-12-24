@@ -1,0 +1,390 @@
+.berux-upgrade {
+    padding: 26px 0 8px;
+}
+
+.guide-page {
+    padding: 26px 0 8px;
+}
+
+.guide-page__head {
+    margin-bottom: 22px;
+}
+
+.guide-page__eyebrow {
+    margin: 0 0 8px;
+    color: #a5a5ae;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.guide-page h2 {
+    margin: 0;
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+.guide-page__head > p:last-child {
+    margin: 10px 0 0;
+    color: #a5a5ae;
+}
+
+.guide-page__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.guide-card {
+    min-height: 255px;
+    display: flex;
+    flex-direction: column;
+    padding: 24px;
+    border: 1px solid #ffffff17;
+    border-radius: 18px;
+    background: linear-gradient(150deg, #1c1c21, #101013);
+    color: inherit;
+    text-decoration: none;
+    transition: transform .2s ease, border-color .2s ease;
+}
+
+.guide-card:hover,
+.guide-card:focus-visible {
+    transform: translateY(-4px);
+    border-color: #ffffff55;
+}
+
+.guide-card__number {
+    color: #67676f;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+}
+
+.guide-card__icon {
+    width: 100%;
+    height: 126px;
+    display: block;
+    margin: 22px 0 18px;
+    border-radius: 14px;
+    object-fit: cover;
+    background: #ffffff10;
+}
+
+.guide-card strong {
+    font-size: 1.08rem;
+    line-height: 1.45;
+}
+
+.guide-card__action {
+    margin-top: auto;
+    padding-top: 18px;
+    color: #fff;
+    font-size: .86rem;
+    font-weight: 800;
+}
+
+.site-breadcrumb {
+    position: sticky;
+    top: 70px;
+    z-index: 1;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px max(18px, calc((100% - 960px) / 2 + 18px));
+    border-bottom: 1px solid #ffffff14;
+    background: #0d0d10;
+    color: #a5a5ae;
+    font-size: .86rem;
+}
+
+.site-breadcrumb[hidden] {
+    display: none;
+}
+
+.site-breadcrumb__root {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #d7d7dc;
+    text-decoration: none;
+}
+
+.site-breadcrumb__root:hover,
+.site-breadcrumb__root:focus-visible,
+.site-breadcrumb__root--active {
+    color: #fff;
+}
+
+.site-breadcrumb__root svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.site-breadcrumb__chevron {
+    color: #67676f;
+    font-size: 1.2rem;
+}
+
+.site-breadcrumb__current {
+    color: #fff;
+    font-weight: 700;
+}
+
+.berux-upgrade__head {
+    margin-bottom: 22px;
+}
+
+.berux-upgrade__eyebrow {
+    margin: 0 0 8px;
+    color: #a5a5ae;
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.berux-upgrade__title {
+    margin: 0;
+    font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+.berux-upgrade__copy {
+    max-width: 620px;
+    margin: 10px 0 0;
+    color: #a5a5ae;
+}
+
+.berux-upgrade__grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.berux-upgrade__card {
+    min-height: 210px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px;
+    border: 1px solid #ffffff17;
+    border-radius: 18px;
+    background: linear-gradient(150deg, #1c1c21, #101013);
+    color: inherit;
+    text-decoration: none;
+    transition: transform .2s ease, border-color .2s ease;
+}
+
+.berux-upgrade__card:hover,
+.berux-upgrade__card:focus-visible {
+    transform: translateY(-4px);
+    border-color: #ffffff55;
+}
+
+.berux-upgrade__icon {
+    width: 42px;
+    height: 42px;
+    margin-bottom: 20px;
+}
+
+.berux-upgrade__card h3 {
+    margin: 0 0 8px;
+    font-size: 1.08rem;
+}
+
+.berux-upgrade__card p {
+    margin: 0 0 18px;
+    color: #a5a5ae;
+    font-size: .92rem;
+}
+
+.berux-upgrade__action {
+    margin-top: auto;
+    color: #fff;
+    font-size: .86rem;
+    font-weight: 800;
+}
+
+.berux-patch {
+    padding: 26px 0 8px;
+}
+
+.berux-patch__hero {
+    overflow: hidden;
+    border: 1px solid #ffffff17;
+    border-radius: 22px;
+    background: #f4f7fb;
+    color: #14213d;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .28);
+}
+
+.berux-patch__image {
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    object-fit: cover;
+}
+
+.berux-patch__body {
+    padding: 28px;
+}
+
+.berux-patch__title-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.berux-patch__title-row h2 {
+    margin: 0;
+    font-size: clamp(2rem, 7vw, 3.2rem);
+    line-height: 1;
+}
+
+.berux-patch__tag {
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #e8f0ff;
+    color: #2563eb;
+    font-size: .78rem;
+    font-weight: 800;
+}
+
+.berux-patch__subtitle {
+    margin: 12px 0 22px;
+    color: #64748b;
+}
+
+.berux-patch__chips {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.berux-patch__chips span {
+    padding: 9px 14px;
+    border: 1px solid #dbe5f2;
+    border-radius: 999px;
+    background: #f8fafc;
+    color: #334155;
+    font-size: .84rem;
+    font-weight: 700;
+}
+
+.berux-patch__stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.berux-patch__stats div {
+    padding: 16px;
+    border: 1px solid #dbe5f2;
+    border-radius: 14px;
+    background: #f8fafc;
+}
+
+.berux-patch__stats small,
+.berux-patch__stats strong {
+    display: block;
+}
+
+.berux-patch__stats small {
+    margin-bottom: 4px;
+    color: #64748b;
+}
+
+.berux-patch__download {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 58px;
+    border-radius: 14px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 1.05rem;
+    font-weight: 800;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(37, 99, 235, .28);
+}
+
+.berux-patch__download:hover,
+.berux-patch__download:focus-visible {
+    background: #1d4ed8;
+}
+
+.berux-patch__actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.berux-patch__actions a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    border: 1px solid #dbe5f2;
+    border-radius: 14px;
+    background: #fff;
+    color: #334155;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.berux-patch__actions a:hover,
+.berux-patch__actions a:focus-visible {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+
+.berux-patch__hash {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #f8fafc;
+    color: #64748b;
+    font-family: ui-monospace, Consolas, monospace;
+    font-size: .76rem;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 720px) {
+    .site-breadcrumb {
+        top: 70px;
+        padding-inline: 18px;
+    }
+
+    .berux-upgrade__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .guide-page__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .berux-upgrade__card {
+        min-height: 0;
+    }
+
+    .berux-patch__body {
+        padding: 20px;
+    }
+
+    .berux-patch__stats,
+    .berux-patch__actions {
+        grid-template-columns: 1fr;
+    }
+}

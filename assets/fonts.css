@@ -1,0 +1,4 @@
+/* Locally bundled Be Vietnam Pro font subsets. System fallback remains available. */
+@font-face{font-family:'Be Vietnam Pro';src:url('fonts/QdVMSTAyLFyeg_IDWvOJmVES_HSQI281Rb0.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap;}
+@font-face{font-family:'Be Vietnam Pro';src:url('fonts/QdVMSTAyLFyeg_IDWvOJmVES_HSQI287Rb0bcw.woff2') format('woff2');font-style:normal;font-weight:600;font-display:swap;}
+@font-face{font-family:'Be Vietnam Pro';src:url('fonts/QdVMSTAyLFyeg_IDWvOJmVES_HSQI286Rb0bcw.woff2') format('woff2');font-style:normal;font-weight:800;font-display:swap;}

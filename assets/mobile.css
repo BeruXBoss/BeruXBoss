@@ -1,0 +1,45 @@
+/* Máy tính: menu trên; thẻ nổi nhẹ khi rê chuột */
+@media (min-width:769px){
+.the,.guide-card,.berux-upgrade__card{transition:transform .2s,border-color .2s}
+.the:hover,.guide-card:hover,.berux-upgrade__card:hover{transform:translateY(-3px)}
+}
+/* Điện thoại: thanh điều hướng dưới kiểu app */
+@media (max-width:768px){
+body{padding-bottom:calc(96px + env(safe-area-inset-bottom,0px))}
+/* backdrop-filter trên header làm menu fixed bị dính lên đầu trang */
+header{backdrop-filter:none;background:#08080a;z-index:20}
+header .khung{justify-content:center;padding:14px}
+header nav{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:6px;background:#17171bfa;border:1px solid #ffffff24;border-radius:22px;box-shadow:0 12px 36px #000c}
+header nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-width:0;min-height:52px;padding:4px 0;border-radius:16px;font-size:0;color:#9d9da6}
+header nav a::before{content:"";width:21px;height:21px;background:currentColor;-webkit-mask:center/contain no-repeat;mask:center/contain no-repeat}
+header nav a::after{font-size:.66rem;line-height:1.2;white-space:nowrap}
+header nav a.bat{background:#ffffff1c;color:#fff;animation:none;box-shadow:none}
+/* nút tải nổi ở giữa */
+header nav a[href="#aov3105"]{margin-top:-24px;background:#fff;color:#08080a;border:4px solid #08080a;box-shadow:0 0 18px #fff5}
+header nav a[href="#aov3105"].bat{background:#fff;color:#08080a;box-shadow:0 0 24px 4px #fff8}
+header nav a:active,.the:active,.guide-card:active,.berux-upgrade__card:active{transform:scale(.96)}
+.site-breadcrumb{display:none!important}
+.khung{padding-left:14px;padding-right:14px}
+.bia{margin-top:14px;border-radius:16px}
+section{margin-top:26px}
+.to{font-size:1.55rem;margin:26px 0 18px}
+.ds,.guide-page__grid,.berux-upgrade__grid{grid-template-columns:minmax(0,1fr);gap:12px}
+.the{flex-wrap:wrap;padding:16px;gap:12px}
+.the img{width:54px;height:54px}
+.the em{flex:1 0 100%;text-align:center;padding:12px}
+.guide-card,.berux-upgrade__card{min-height:0;padding:18px}
+.guide-page,.berux-upgrade,.berux-patch{padding-top:16px}
+.berux-patch__image{max-height:240px;object-fit:cover}
+.berux-patch__body{padding:17px}
+.berux-patch__stats,.berux-patch__actions{grid-template-columns:minmax(0,1fr)}
+header nav a[href="#trangchu"]::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M3%2010l9-7%209%207v11H3zM9%2021v-7h6v7%27/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M3%2010l9-7%209%207v11H3zM9%2021v-7h6v7%27/%3E%3C/svg%3E")}
+header nav a[href="#trangchu"]::after{content:"Trang chủ"}
+header nav a[href="#congdong"]::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M9%2011a4%204%200%20100-8%204%204%200%20000%208zM2%2021v-2a4%204%200%20014-4h6a4%204%200%20014%204v2M16%203a4%204%200%20010%208M22%2021v-2a4%204%200%2000-3-4%27/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M9%2011a4%204%200%20100-8%204%204%200%20000%208zM2%2021v-2a4%204%200%20014-4h6a4%204%200%20014%204v2M16%203a4%204%200%20010%208M22%2021v-2a4%204%200%2000-3-4%27/%3E%3C/svg%3E")}
+header nav a[href="#congdong"]::after{content:"Cộng đồng"}
+header nav a[href="#aov3105"]::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%203v12M7%2010l5%205%205-5M4%2021h16%27/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M12%203v12M7%2010l5%205%205-5M4%2021h16%27/%3E%3C/svg%3E")}
+header nav a[href="#aov3105"]::after{content:"Tải Patch"}
+header nav a[href="#lienhe"]::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M3%205h18v14H3zM3%206l9%207%209-7%27/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M3%205h18v14H3zM3%206l9%207%209-7%27/%3E%3C/svg%3E")}
+header nav a[href="#lienhe"]::after{content:"Liên hệ"}
+header nav a[href="#huongdan"]::before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M4%204h6a2%202%200%20012%202v14a2%202%200%2000-2-2H4zM20%204h-6a2%202%200%2000-2%202v14a2%202%200%20012-2h6z%27/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27black%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M4%204h6a2%202%200%20012%202v14a2%202%200%2000-2-2H4zM20%204h-6a2%202%200%2000-2%202v14a2%202%200%20012-2h6z%27/%3E%3C/svg%3E")}
+header nav a[href="#huongdan"]::after{content:"Hướng dẫn"}
+}
