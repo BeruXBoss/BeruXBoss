@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hướng dẫn sử dụng ESign cơ bản</title>
+    <link rel="stylesheet" href="../../assets/mobile.css">
+    <link rel="stylesheet" href="../../assets/upgrade.css">
+    <style>
+        body { background: #0b0f19; color: #fff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; padding: 20px; line-height: 1.6; }
+        .guide-container { max-width: 800px; margin: 0 auto; background: #131b2e; padding: 30px; border-radius: 16px; border: 1px solid rgba(255,255,255,0.1); }
+        h1 { color: #38bdf8; font-size: 24px; margin-bottom: 20px; }
+        h2 { color: #f43f5e; font-size: 20px; margin-top: 25px; }
+        p, li { color: #cbd5e1; }
+        ul, ol { padding-left: 20px; }
+        .back-btn { display: inline-block; margin-bottom: 20px; padding: 10px 18px; background: #38bdf8; color: #0b0f19; font-weight: bold; border-radius: 8px; text-decoration: none; }
+        .back-btn:hover { background: #0ea5e9; }
+    </style>
+</head>
+<body>
+    <div class="guide-container">
+        <a href="../../index.html" class="back-btn">← Quay lại trang chủ</a>
+        <h1>HƯỚNG DẪN SỬ DỤNG ESIGN CƠ BẢN</h1>
+        <p>ESign là một ứng dụng giúp bạn sign (ký) file IPA bằng chứng chỉ để cài đặt lên thiết bị iPhone/iPad.</p>
+        
+        <h2>Bước 1: Cài đặt ESign và Chế độ Nhà phát triển</h2>
+        <p>Nếu bạn đang dùng iOS 16 trở lên, sau khi cài đặt ESign, hãy vào: <strong>Cài đặt -> Quyền riêng tư & Bảo mật -> Chế độ Nhà phát triển -> Bật lên</strong> và khởi động lại thiết bị.</p>
+        
+        <h2>Bước 2: Import (nhập) chứng chỉ vào ESign</h2>
+        <p>Bộ chứng chỉ bao gồm 2 file: <code>.p12</code> và <code>.mobileprovision</code> (thường được nén trong file ZIP ví dụ <code>Cert.zip</code>).</p>
+        <ol>
+            <li>Mở app ESign, chọn tab <strong>File</strong> -> Bấm vào dấu 3 chấm ở góc phải -> Chọn <strong>Nhập</strong> và tìm đến file ZIP chứng chỉ vừa tải.</li>
+            <li>Bấm vào file ZIP và chọn <strong>Giải nén</strong>.</li>
+            <li>Bấm vào file <code>.p12</code> -> Chọn <strong>Nhập kho chứng chỉ</strong> -> Nhập mật khẩu (pass) do chủ cert cung cấp và bấm <strong>OK</strong>.</li>
+            <li>Bấm tiếp vào file <code>.mobileprovision</code> -> Chọn <strong>Nhập</strong>.</li>
+            <li>Kiểm tra lại bằng cách vào: <strong>Cài đặt (bánh răng) -> Quản lý chứng chỉ</strong> (thấy hiển thị chữ <em>Good</em> màu xanh lá là thành công).</li>
+        </ol>
+
+        <h2>Bước 3: Sign (ký) file IPA</h2>
+        <ol>
+            <li>Tải file IPA về máy, mở app ESign -> Tab <strong>File</strong> -> Dấu 3 chấm -> <strong>Nhập</strong> file IPA.</li>
+            <li>Bấm vào file IPA vừa nhập -> Chọn <strong>Nhập vào thư viện</strong>.</li>
+            <li>Chuyển qua tab <strong>Apps</strong>, bấm vào ứng dụng cần ký và chọn <strong>Ký</strong>.</li>
+            <li>Tùy chỉnh Tên app, Bundle Định danh (nếu muốn cài song song), chọn đúng chứng chỉ vừa nhập và bấm <strong>Chữ Ký</strong>.</li>
+            <li>Bấm <strong>Cài đặt</strong> khi có thông báo hiển thị để đưa ứng dụng ra ngoài màn hình chính.</li>
+        </ol>
+    </div>
+</body>
+</html>

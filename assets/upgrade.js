@@ -22,19 +22,19 @@
                     <p>Chọn hướng dẫn phù hợp với phương pháp cài bạn đang sử dụng.</p>
                 </div>
                 <div class="guide-page__grid">
-                    <a class="guide-card" href="https://khogamefree.com/guides/huong-dan-cai-tipa-bang-trollstore" target="_self">
+                    <a class="guide-card" href="guides/huong-dan-cai-tipa-bang-trollstore.html" target="_self">
                         <span class="guide-card__number">01</span>
                         <img class="guide-card__icon" src="assets/guides/trollstore.webp" alt="Hướng dẫn cài TIPA bằng TrollStore">
                         <strong>Hướng dẫn cài TIPA bằng TrollStore</strong>
                         <span class="guide-card__action">Xem hướng dẫn →</span>
                     </a>
-                    <a class="guide-card" href="https://khogamefree.com/guides/huong-dan-su-dung-esgin" target="_self">
+                    <a class="guide-card" href="guides/huong-dan-su-dung-esgin.html" target="_self">
                         <span class="guide-card__number">02</span>
                         <img class="guide-card__icon" src="assets/guides/esign-basic.jpg" alt="Hướng dẫn sử dụng ESign cơ bản">
                         <strong>Hướng dẫn sử dụng ESign cơ bản</strong>
                         <span class="guide-card__action">Xem hướng dẫn →</span>
                     </a>
-                    <a class="guide-card" href="https://khogamefree.com/guides/huong-dan-cai-esgin" target="_self">
+                    <a class="guide-card" href="guides/huong-dan-cai-esgin.html" target="_self">
                         <span class="guide-card__number">03</span>
                         <img class="guide-card__icon" src="assets/guides/esign-app.jpg" alt="Hướng dẫn cài đặt app ESign">
                         <strong>Hướng dẫn cài đặt app ESign</strong>
